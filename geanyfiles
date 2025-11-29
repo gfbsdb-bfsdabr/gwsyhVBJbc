@@ -1,0 +1,58 @@
+
+;path to alter, use notepad with admin rights to overwrite
+;==========================================================
+"C:\Program Files\Geany\data\filedefs\filetypes.asm"
+;==========================================================
+
+;=================================================================================================================================
+# For complete documentation of this file, please see Geany's main documentation
+[styling]
+# Edit these in the colorscheme .conf file instead
+default=default
+comment=comment_line
+commentblock=comment
+commentdirective=comment
+number=number_1
+string=string_1
+operator=operator
+identifier=identifier_1
+cpuinstruction=keyword_1
+mathinstruction=keyword_2
+register=type
+directive=preprocessor
+directiveoperand=keyword_3
+character=character
+stringeol=string_eol
+extinstruction=keyword_4
+
+[keywords]
+# all items must be in one line
+# this is by default a very simple instruction set; not of Intel or so
+instructions=hlt lad spi add sub mul div jmp jez jgz jlz swap jsr ret pushac popac addst subst mulst divst lsa lds push pop cli ldi ink lia dek ldx mov movq movdqa extern MAIN:PROC :PROC
+registers= rax eax ax ah al rbx ebx bx bh bl rcx ecx cx ch cl rdx edx dx dh dl rsi esi si sil rdi edi di dil rbp rsp r8 r8d r8w r8b r9 r9d r9w r9b r10 r10d r10w r10b r11 r11d r11w r11b r12 r12d r12w r12b r13 r13d r13w r13b r14 r14d r14w r14b r15 r15d r15w r15b xmm0 xmm1 xmm2 xmm3 xmm4 xmm5 xmm6 xmm7 xmm8 xmm9 xmm10 xmm11 xmm12 xmm13 xmm14 xmm15 ymm0 ymm1 ymm2 ymm3 ymm4 ymm5 ymm6 ymm7 ymm8 ymm9 ymm10 ymm11 ymm12
+
+directives=org list nolist page equivalent word text
+
+;=================================================================================================================================
+
+;applying dark mode. you will need to create a new dir at this path, with a 'settings.ini' file 
+;==========================================================
+;"C:\Users\usr\AppData\Local\gtk-3.0\settings.ini"
+;==========================================================
+[Settings]
+gtk-application-prefer-dark-theme = true
+
+;=================================================================================================================================
+
+;its been a while since ive not used a default theme(there are plenty to chose from), but this is the path to add your own to
+;you can copy/paste another and edit the color's hex or what gets what color
+;==========================================================
+C:\Users\usr\AppData\Roaming\geany\colorschemes
+;==========================================================
+
+
+
+
+
+
+
